@@ -11,3 +11,7 @@
 
 **In Practical 6**, I learned how Dynamic Programming can be used to solve optimization problems efficiently. The program uses a DP table to calculate the maximum profit that can be obtained without exceeding the knapsack's capacity. I also added user input functionality, allowing the user to enter the number of items, their weights, profits, and the knapsack capacity. Through this program, I understood how items are selected based on their weight and profit, how tabulation works in Dynamic Programming, and how the optimal set of items can be traced back from the DP table.
 
+**In Practical 7**, I learned how to use Python's re module to work with regular expressions. I understood how to read text from a file using file handling and search for valid email addresses using re.findall(). I also learned how to use patterns to identify email formats, display all matching email addresses, and count the total number of valid emails found. This helped me understand the practical use of regular expressions and file handling in Python.
+
+
+
