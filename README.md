@@ -13,5 +13,7 @@
 
 **In Practical 7**, I learned how to use Python's re module to work with regular expressions. I understood how to read text from a file using file handling and search for valid email addresses using re.findall(). I also learned how to use patterns to identify email formats, display all matching email addresses, and count the total number of valid emails found. This helped me understand the practical use of regular expressions and file handling in Python.
 
+**In Practical 8**, learned how to perform file handling operations in Python using open(), readlines(), and writelines(). I understood how to read data from a text file, count the total number of lines, and extract the first two lines using list slicing. I also learned how to display the extracted lines and write them into another file using write mode. This helped me understand how to read, process, and transfer data between text files in Python.
+
 
 
