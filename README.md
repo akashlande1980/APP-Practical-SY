@@ -15,5 +15,7 @@
 
 **In Practical 8**, learned how to perform file handling operations in Python using open(), readlines(), and writelines(). I understood how to read data from a text file, count the total number of lines, and extract the first two lines using list slicing. I also learned how to display the extracted lines and write them into another file using write mode. This helped me understand how to read, process, and transfer data between text files in Python.
 
+**In Practical 9**, I learned how to convert CSV data into JSON format using Python. I understood how to use the csv and json modules to read data from a CSV file and store it in a list of dictionaries using csv.DictReader(). I also learned how to write the extracted data into a JSON file using json.dump() with proper indentation. This helped me understand how to work with different file formats and convert data from one format to another using Python
+
 
 
